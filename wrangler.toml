@@ -1,0 +1,26 @@
+name = "messenger-agent-pro"
+main = "src/worker.ts"
+compatibility_date = "2024-10-01"
+
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "messenger-agent-pro-assets"
+
+[[kv_namespaces]]
+binding = "KV_SESSIONS"
+id = "82128d153f16435fa8a14e7822822c53"
+
+[[kv_namespaces]]
+binding = "KV_CONFIG"
+id = "5a6926135e9b49fb8d45b6533d768a40"
+
+[vars]
+OPENAI_MODEL = "gpt-4o-mini"
+FB_VERIFY_TOKEN = "verify-token-dev"
+PROMPT_SUFFIX = "Trả lời ngắn gọn bằng tiếng Việt."
+HISTORY_LIMIT = "10"
+ASSETS_PUBLIC_BASE_URL = "https://pub-9e6b567626f74706b672988d6f9556f2.r2.dev"
+EMBEDDING_MODEL = "text-embedding-3-small"
+TELEGRAM_BOT_TOKEN = "8584092864:AAH7wK52dC-fjyUgEtK-u3p_t5XBzE2mq_Y"
+TELEGRAM_SUPPORT_CHAT_ID = "-1003420667201"
+SUPPORT_SUPPRESS_MINUTES = "1440"
